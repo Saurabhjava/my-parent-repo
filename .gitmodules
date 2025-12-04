@@ -1,0 +1,6 @@
+[submodule "modules/module-core"]
+	path = modules/module-core
+	url = https://github.com/Saurabhjava/module-core.git
+[submodule "modules/module-app"]
+	path = modules/module-app
+	url = https://github.com/Saurabhjava/module-app.git
